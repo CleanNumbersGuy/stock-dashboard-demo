@@ -96,7 +96,7 @@ export default function PortfolioDashboard() {
     if (caller === 0) {
       setTimeout(function () {
         RefreshPage(false, 0);
-      }, 300000);
+      }, 900000);
     }
   } finally {
     setLoading(false);

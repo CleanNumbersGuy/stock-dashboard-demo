@@ -5,10 +5,10 @@ export default function Footer() {
 
       <p>
         <a
-          href="https://www.w3schools.com/w3css/default.asp"
+          href="https://www.w3schools.com/w3css/w3css_templates.asp"
           target="_blank"
         >
-          w3.css
+          w3.css (Analytics Template)
         </a>
       </p>
 
